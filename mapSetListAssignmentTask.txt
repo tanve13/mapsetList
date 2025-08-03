@@ -1,0 +1,158 @@
+Solutions
+Docs
+Community
+Teach
+Play
+
+2.2.0
+JVM
+Program arguments
+Copy link
+Share code
+Run
+////1. Write a Kotlin program to create an array of 5 integers and print the sum of all elements.
+// fun main(){
+//     val elements = arrayOf(3,4,5,7,8)
+//      var sum = 0
+//     for(i in elements){
+//         sum = sum+i
+//     }
+//            println(sum)
+// }
+​
+///2. Create an array of strings representing 5 subject names. Print them using a for loop.
+// fun main(){
+//     val subject = arrayOf("Maths","java","C++","C","oops")
+//     for(sub in subject){
+//     println(sub)
+//     }
+//     }
+//3. Initialize an array of 10 numbers. Replace every even number with zero and print the array
+// fun main(){
+//     val arr = arrayOf(1,2,3,4,5,6,7,8,9,10)
+//    for(i in arr.indices){
+//        if(arr[i]%2 == 0){
+//        arr[i] = 0
+//    }
+//    }
+//    for(num in arr){
+//        println(num)
+//    }
+// }
+​
+///4. Write a function that takes an array of integers and returns the maximum value.
+// fun findMaxValue(arr: Array<Int>): Int {
+//     var max = arr[0]
+//     for (i in arr) {
+//         if (i > max) {
+//             max = i
+//         }
+//     }
+//     return max
+// }
+​
+// fun main() {
+//     val numbers = arrayOf(12, 45, 67, 23, 89, 34)
+//     val max = findMaxValue(numbers)
+//     println("Maximum value is: $max")
+// }
+​
+​
+////5. Write a Kotlin program to find the average of values stored in an array of size 6.
+// fun main(){
+//     val values = arrayOf(2,4,6,7,8,9)
+//      var sum = 0
+//     for(i in values){
+//         sum = sum + i
+//     }
+//      var avg = sum/values.size
+//     println(avg)
+// }
+​
+//6.Create a List of 5 names. Print the name at index 2
+// fun main(){
+//     val names = arrayOf("A","B","C","D")
+//     println(names[2])
+// }
+​
+///7. Create a mutableListOf of city names. 
+//Add 2 more cities and remove 1. Then print the final list.
+// fun main(){
+//     val cities = mutableListOf("Jalandhar","Chandigarh","Pune","Amritsar","Delhi","Lucknow")
+//     cities.add("Gurgaon")
+//     cities.add("Kolkata")
+//     cities.remove("Lucknow")
+//     println(cities)
+// }
+​
+//8.8. Write a program that uses listOf() to store marks and prints only those above 70 using filter
+// fun main(){
+//     val marks = listOf(60,30,80,70,90)
+//     println(marks.filter{it>70})
+// }
+​
+//9.Create a List of integers and use the map function to generate a new list containing their squares.
+// fun main(){
+//     val num = listOf(2,4,6,7)
+//     println(num.map{it*it})
+// }
+​
+//10. Write a Kotlin function that accepts a List<String> of fruits and prints the list in reverse order.
+// fun main(){
+//     val fruits :List<String> = listOf("Apple","Mango","Orange","Banana")
+//     for(i in fruits.size-1 downTo 0){
+//         println(fruits[i])
+//     }
+// }
+​
+//11.11. Create a Set with duplicate values. Print it and explain how duplicates are handled.
+// fun main(){
+//     val name = setOf("a","b","c","d","b")
+//     println(name) ////by default it remove duplicate element
+// }
+ 
+​
+//12. Create a mutableSetOf of roll numbers. 
+//Add a new roll number, then try adding a duplicate. Print the result.
+// fun main(){
+//     val rollNumber = mutableSetOf(1,3,5,7,8)
+//     rollNumber.add(4)
+//     rollNumber.add(8)
+//     println(rollNumber)
+// }
+// //13. Write a function that checks if a given number exists in a Set and returns true or false.
+// fun checkNumber(num:Int,setNumber:Set<Int>):Boolean{
+//    var valuexit = false
+//  for(i in setNumber){
+//      if(i == num){
+//       valuexit = true
+//      }else{
+//           valuexit = false
+//      }
+//      }
+//  return valuexit
+// }
+// fun main(){
+//     println(checkNumber(6,setOf(3,7,8,9)))
+// }
+​
+//14.14. Create a mapOf() to store employee names and their IDs. 
+//Print each name with its corresponding ID.
+// fun main(){
+//     val employeeNameId = mapOf("Raj" to 101,"Reeta" to 102,"Raghav" to 103)
+//     for((name,id) in employeeNameId){
+//         println("$name=>$id")
+//     }
+// }
+​
+​
+//15.Create a mutableMapOf to store subjects and marks.
+// Update marks of one subject and remove another. Print the final map.
+// fun main(){
+//     val subMark = mutableMapOf("Java" to 89,"C" to 78,"OOPS" to 90,"C++" to 87)
+//     subMark["Rdbms"] = 78
+//     subMark.remove("C")
+//     for((name,id) in subMark){
+//          println("$name=>$id")
+//      }
+// }
