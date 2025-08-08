@@ -1,0 +1,36 @@
+arrayOf and listOf
+add element on index basis
+list is like interface esme hm particular ik data type likhete hai and listOf()is function elements decalre krte hai///////******************map mutable example1****************
+// fun main(){
+// val country = mutableMapOf("In" to "India","us" to "United States")
+// println("code in : ${country["In"]}")
+
+// for((key,value) in country){
+//     println("$key=>$value")
+// }
+// }
+
+///*********************map mutable example2*****************************
+// fun main(){
+// val studentMarks = mutableMapOf("A" to 85,"B" to 78,"C" to 90,"D" to 50)
+// studentMarks["E"] = 67
+//     for((name, marks) in studentMarks){
+//         println("$name =>$marks")
+//     }
+// }
+
+////
+
+data class Student(val name: String, val marks: Int)
+
+fun main() {
+    val stu: List<Student> = listOf(
+        Student("Tanveer", 89),
+        Student("Harsh", 96),
+        Student("Vanshika", 87),
+        Student("Raj", 90),
+        Student("Hee", 79)
+    )
+
+    println(stu)
+}
